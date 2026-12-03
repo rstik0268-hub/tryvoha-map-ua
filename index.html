@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>ТРИВОГА MAP UA</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Тривога Map UA">
+      <span class="brand-mark">UA</span>
+      <span><strong>ТРИВОГА MAP</strong><small>УКРАЇНА · ІНФОРМАЦІЙНА КАРТА</small></span>
+    </a>
+    <div class="top-meta"><span class="live-dot"></span><span id="connection-label">ДЕМО-РЕЖИМ</span><span id="clock">--:--:--</span></div>
+  </header>
+
+  <main class="layout">
+    <section class="map-panel">
+      <div class="section-head">
+        <div><p class="eyebrow">ГОЛОВНА КАРТА</p><h1>Повітряна ситуація</h1></div>
+        <span class="demo-badge">ТЕСТОВІ ДАНІ</span>
+      </div>
+      <div id="map" role="application" aria-label="Карта України"></div>
+      <div class="map-foot">
+        <span><i class="legend red"></i>Тривога</span>
+        <span><i class="legend green"></i>Відбій</span>
+        <span><i class="legend gray"></i>Немає даних</span>
+        <span class="map-note">Не використовувати як джерело рішень під час небезпеки</span>
+      </div>
+    </section>
+
+    <aside class="side-panel">
+      <section class="status-card">
+        <p class="eyebrow">СТАН СИСТЕМИ</p>
+        <div class="status-main"><span class="status-symbol">i</span><div><strong>Демонстраційний режим</strong><small>Реальні дані ще не підключені</small></div></div>
+        <p class="notice">Кольори та статуси нижче є прикладом інтерфейсу. Перевіряйте сповіщення в офіційному застосунку «Повітряна тривога» та повідомлення місцевої влади.</p>
+      </section>
+
+      <section class="regions">
+        <div class="section-head compact"><div><p class="eyebrow">РЕГІОНИ</p><h2>Області України</h2></div><span class="count" id="region-count">0</span></div>
+        <label class="search"><span>⌕</span><input id="region-search" type="search" placeholder="Знайти область..." autocomplete="off"></label>
+        <div id="region-list" class="region-list"></div>
+      </section>
+
+      <section class="telegram-card">
+        <p class="eyebrow">ІНФОРМАЦІЙНЕ ДЖЕРЕЛО</p>
+        <strong>Telegram-канал</strong>
+        <p>Посилання на канал, який ти надав. Повідомлення не копіюються автоматично й не перевіряються цим сайтом.</p>
+        <a class="telegram-link" href="https://t.me/povitryanatrivogaaa" target="_blank" rel="noopener noreferrer">Відкрити канал <span>↗</span></a>
+      </section>
+    </aside>
+  </main>
+  <footer>
+    <span>ТРИВОГА MAP UA · версія 1.0.0</span>
+    <span>Інформаційний проєкт · Не замінює офіційні сповіщення</span>
+  </footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
